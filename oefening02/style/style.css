@@ -1,0 +1,14 @@
+body{
+    background-color: black;
+    color: aliceblue;
+    font-family: sans-serif;
+}
+img{
+    width: 400px;
+}
+a{
+    color: red;
+    text-decoration: none;
+}a:hover{
+    text-decoration: underline ;
+}
